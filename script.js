@@ -19,9 +19,162 @@ const serviceItems = [
   },
 ];
 
+const photoToolItems = [
+  {
+    title: "Nikon D3300",
+    category: "Appareil photo",
+    description: "Boîtier reflex Nikon D3300 avec objectif.",
+    photos: [
+      { src: "assets/photo-tools/nikon-d3300.png", alt: "Appareil photo reflex Nikon D3300" },
+    ],
+  },
+  {
+    title: "Objectifs photo",
+    category: "Objectifs",
+    description: "Une sélection d'objectifs pour varier les focales et les cadrages.",
+    photos: [
+      { src: "assets/photo-tools/objectifs-photo.png", alt: "Sélection d'objectifs photo" },
+    ],
+  },
+  {
+    title: "Nikon D850",
+    category: "Appareil photo",
+    description: "Boîtier Nikon D850 équipé d'un objectif NIKKOR 24–70 mm.",
+    photos: [
+      { src: "assets/photo-tools/nikon-d850.png", alt: "Appareil photo Nikon D850 avec objectif NIKKOR" },
+    ],
+  },
+  {
+    title: "Éclairage de studio",
+    category: "Éclairage",
+    description: "Équipement d'éclairage et modeleurs de lumière pour les séances photo.",
+    photos: [
+      { src: "assets/photo-tools/eclairage-studio.png", alt: "Équipement d'éclairage de studio Profoto" },
+    ],
+  },
+  {
+    title: "Adobe Photoshop",
+    category: "Logiciel photo",
+    description: "Retouche avancée, détourage et composition d'images.",
+    photos: [
+      { src: "assets/photo-tools/photoshop.png", alt: "Logo Adobe Photoshop" },
+    ],
+  },
+];
+
+const videoServiceItems = [
+  {
+    icon: "clapperboard",
+    title: "Films publicitaires",
+    description: "Création de spots et de films de marque, de la conception au tournage.",
+    features: ["Direction créative", "Tournage", "Montage"],
+  },
+  {
+    icon: "music-2",
+    title: "Clips musicaux",
+    description: "Réalisation de clips avec une identité visuelle adaptée à chaque artiste.",
+    features: ["Direction artistique", "Captation", "Post-production"],
+  },
+  {
+    icon: "film",
+    title: "Documentaires & films institutionnels",
+    description: "Des récits visuels pour présenter une organisation, une activité ou un événement.",
+    features: ["Préparation", "Réalisation", "Montage"],
+  },
+];
+
+const photoServiceItems = [
+  {
+    icon: "user-round",
+    title: "Portraits",
+    description: "Portraits professionnels et personal branding pour valoriser votre identité.",
+    features: ["Portraits corporate", "Séances en studio", "Direction de pose"],
+  },
+  {
+    icon: "package",
+    title: "Photographie de produits",
+    description: "Images soignées pour présenter vos produits et votre marque.",
+    features: ["Packshots", "Catalogues e-commerce", "Mise en scène"],
+  },
+  {
+    icon: "aperture",
+    title: "Reportages & événements",
+    description: "Reportages éditoriaux et couverture photographique de vos événements.",
+    features: ["Événements de marque", "Reportages éditoriaux", "Retouche et livraison"],
+  },
+];
+
 const stackItems = [
   ["HTML", "html5"], ["CSS", "css3"], ["JavaScript", "javascript"], ["React", "react"],
   ["Node.js", "nodejs"], ["Laravel", "laravel"], ["PHP", "php"], ["Python", "python"],
+];
+
+const videoToolItems = [
+  {
+    title: "Sony Alpha 7R",
+    category: "Matériel",
+    description: "Appareil hybride plein format avec objectif FE 24-105 mm.",
+    photos: [
+      { src: "assets/video-tools/sony-alpha-7-24-105.png", alt: "Appareil photo Sony Alpha 7R avec objectif 24-105 mm" },
+    ],
+  },
+  {
+    title: "DJI RS 4",
+    category: "Matériel",
+    description: "Stabilisateur professionnel pour mouvements fluides.",
+    photos: [
+      { src: "assets/video-tools/dji-rs4-gimbal.png", alt: "Stabilisateur DJI RS 4" },
+    ],
+  },
+  {
+    title: "Drone DJI",
+    category: "Matériel",
+    description: "Prises de vue aériennes stabilisées.",
+    photos: [
+      { src: "assets/video-tools/dji-drone-transparent.png", alt: "Drone DJI" },
+    ],
+  },
+  {
+    title: "DJI Osmo Mobile SE",
+    category: "Matériel",
+    description: "Stabilisateur compact pour téléphone.",
+    photos: [
+      { src: "assets/video-tools/dji-osmo-mobile-se.png", alt: "DJI Osmo Mobile SE avec smartphone" },
+    ],
+  },
+  {
+    title: "Microphone cravate sans fil",
+    category: "Matériel",
+    description: "Capture audio nomade avec récepteur universel.",
+    photos: [
+      { src: "assets/video-tools/microphone-cravate.png", alt: "Kit de microphones cravate sans fil" },
+    ],
+  },
+  {
+    title: "CapCut",
+    category: "Logiciel",
+    description: "Montage et édition vidéo.",
+    photos: [
+      { src: "assets/video-tools/capcut.png", alt: "Logo CapCut" },
+    ],
+  },
+  {
+    title: "Adobe After Effects",
+    category: "Logiciel",
+    imageScale: 0.78,
+    description: "Animation et effets visuels.",
+    photos: [
+      { src: "assets/video-tools/after-effects.png", alt: "Logo Adobe After Effects" },
+    ],
+  },
+  {
+    title: "Adobe Photoshop",
+    category: "Logiciel",
+    description: "Retouche photo et création graphique.",
+    photos: [
+      { src: "assets/video-tools/photoshop.png", alt: "Logo Adobe Photoshop" },
+    ],
+  },
 ];
 
 const devProjects = [
@@ -55,6 +208,36 @@ const devProjects = [
     stack: ["React Native", "Firebase", "Redux", "Expo"],
     link: "#",
   },
+  {
+    title: "Projet à compléter 04",
+    tech: "Technologies à renseigner",
+    description: "Remplacez ce contenu par la description de votre projet.",
+    image: "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=80",
+    details: "Ajoutez ici les détails de votre projet.",
+    features: ["Fonctionnalité à renseigner"],
+    stack: ["Technologie à renseigner"],
+    link: "#",
+  },
+  {
+    title: "Projet à compléter 05",
+    tech: "Technologies à renseigner",
+    description: "Remplacez ce contenu par la description de votre projet.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+    details: "Ajoutez ici les détails de votre projet.",
+    features: ["Fonctionnalité à renseigner"],
+    stack: ["Technologie à renseigner"],
+    link: "#",
+  },
+  {
+    title: "Projet à compléter 06",
+    tech: "Technologies à renseigner",
+    description: "Remplacez ce contenu par la description de votre projet.",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    details: "Ajoutez ici les détails de votre projet.",
+    features: ["Fonctionnalité à renseigner"],
+    stack: ["Technologie à renseigner"],
+    link: "#",
+  },
 ];
 
 const mediaProjects = {
@@ -64,9 +247,9 @@ const mediaProjects = {
     { title: "Music Video", category: "Clip Musical", description: "Direction artistique et post-production", image: "https://images.unsplash.com/photo-1768483546760-06fdb0efaf81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
   ],
   photo: [
-    { title: "Corporate Portraits", category: "Portrait", description: "Photographie d'entreprise", image: "https://images.unsplash.com/photo-1643264623879-bb85ea39c62a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
-    { title: "Product Photography", category: "Produit", description: "Photographie commerciale", image: "https://images.unsplash.com/photo-1643968612613-fd411aecd1fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
-    { title: "Editorial", category: "Éditorial", description: "Photographie artistique", image: "https://images.unsplash.com/photo-1745847768366-d44dcef9ef35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+    { title: "Portrait d'anniversaire", category: "Portrait", description: "Portrait en extérieur réalisé à l'occasion d'un anniversaire.", image: "assets/photo-projects/portrait-anniversaire.jpg" },
+    { title: "Portrait de fête", category: "Portrait", description: "Portrait festif avec une mise en scène de saison.", image: "assets/photo-projects/portrait-fetes.png" },
+    { title: "Portrait corporate", category: "Corporate", description: "Portrait professionnel réalisé en studio.", image: "assets/photo-projects/portrait-corporate.jpeg" },
   ],
 };
 
@@ -79,13 +262,17 @@ const modalContent = document.querySelector("#modal-content");
 let activeSection = "dev";
 let activeView = "services";
 let currentSlide = 0;
+let activeStackIndex = 0;
+let stackCarouselTimer = null;
+let activeVideoToolIndex = 0;
+let videoToolCarouselTimer = null;
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;",
 })[character]);
 
-function renderServices() {
-  content.innerHTML = `<div class="service-grid content-enter">${serviceItems.map((service) => `
+function renderServices(services = serviceItems) {
+  content.innerHTML = `<div class="service-grid content-enter">${services.map((service) => `
     <article class="service-card reveal">
       <div class="service-icon" aria-hidden="true"><i data-lucide="${service.icon}"></i></div>
       <h3>${service.title}</h3><p>${service.description}</p>
@@ -93,45 +280,469 @@ function renderServices() {
     </article>`).join("")}</div>`;
 }
 
-function renderStack() {
-  content.innerHTML = `<div class="stack-grid content-enter">${stackItems.map(([name, icon]) => `
-    <article class="stack-card reveal">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${icon}/${icon}-original.svg" alt="" loading="lazy">
-      <strong>${name}</strong>
-    </article>`).join("")}</div>`;
+function renderVideoServices() {
+    content.innerHTML = `<div class="service-grid content-enter">${videoServiceItems.map((service) => `
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true"><i data-lucide="${service.icon}"></i></div>
+        <h3>${service.title}</h3><p>${service.description}</p>
+        <ul class="feature-list">${service.features.map((feature) => `<li>${feature}</li>`).join("")}</ul>
+      </article>`).join("")}</div>`;
 }
 
-function renderCarousel() {
-  const project = devProjects[currentSlide];
-  content.innerHTML = `<div class="carousel content-enter">
-    <div class="carousel-stage" id="carousel-stage" role="button" tabindex="0" aria-label="Voir les détails de ${escapeHtml(project.title)}">
-      <img class="carousel-image" src="${project.image}" alt="${escapeHtml(project.title)}">
-      <div class="carousel-shade"></div>
-      <div class="carousel-copy"><h3>${project.title}</h3><p>${project.description}</p><span>${project.tech}</span></div>
+function renderVideoTools(tools = videoToolItems, label = "Matériel vidéo") {
+    content.innerHTML = `<section class="video-tools-carousel content-enter" aria-label="${label}">
+      <div class="video-tools-stage" role="group" aria-label="${label}">
+        <button class="video-tools-arrow prev" type="button" data-video-tool-step="-1" aria-label="Élément précédent">
+          <i data-lucide="chevron-left" aria-hidden="true"></i>
+        </button>
+        ${tools.map((tool, index) => `
+        <article class="video-tool-card" data-video-tool-index="${index}" role="button" tabindex="-1" aria-label="${escapeHtml(tool.title)}">
+          <div class="video-tool-image" style="--tool-image-scale: ${tool.imageScale || 1}">
+          ${tool.photos ? tool.photos.map((photo) => `
+            <img src="${photo.src}" alt="${photo.alt}" loading="lazy" decoding="async">
+          `).join("") : `<i data-lucide="${tool.icon}" aria-hidden="true"></i>`}
+          </div>
+          <span class="video-tool-category">${escapeHtml(tool.category)}</span>
+          <h3>${escapeHtml(tool.title)}</h3>
+          <p>${escapeHtml(tool.description)}</p>
+        </article>`).join("")}
+        <button class="video-tools-arrow next" type="button" data-video-tool-step="1" aria-label="Élément suivant">
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="video-tools-footer">
+        <span class="video-tools-count" id="video-tools-count" aria-live="polite"></span>
+        <div class="video-tools-dots" role="group" aria-label="Choisir un élément">
+          ${tools.map((tool, index) => `
+            <button class="video-tools-dot" type="button" data-video-tool-index="${index}" aria-label="Afficher ${escapeHtml(tool.title)}"></button>
+          `).join("")}
+        </div>
+        <p class="video-tools-hint" aria-hidden="true">Glissez pour parcourir les éléments</p>
+      </div>
+    </section>`;
+
+    const carousel = content.querySelector(".video-tools-carousel");
+    const stage = carousel.querySelector(".video-tools-stage");
+    let pointerStartX = null;
+    let didSwipe = false;
+
+    updateVideoToolCarousel(activeVideoToolIndex);
+
+    carousel.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        updateVideoToolCarousel(activeVideoToolIndex + (event.key === "ArrowRight" ? 1 : -1));
+      }
+    });
+
+    stage.addEventListener("pointerdown", (event) => {
+      didSwipe = false;
+      pointerStartX = event.clientX;
+      if (event.pointerType === "touch") stage.setPointerCapture(event.pointerId);
+    });
+    stage.addEventListener("pointerup", (event) => {
+      if (pointerStartX === null) return;
+      const distance = event.clientX - pointerStartX;
+      pointerStartX = null;
+      if (Math.abs(distance) > 45) {
+        didSwipe = true;
+        updateVideoToolCarousel(activeVideoToolIndex + (distance < 0 ? 1 : -1));
+      }
+    });
+    stage.addEventListener("pointercancel", () => {
+      pointerStartX = null;
+    });
+    stage.addEventListener("click", (event) => {
+      if (didSwipe) {
+        event.preventDefault();
+        event.stopPropagation();
+        didSwipe = false;
+      }
+    });
+
+    configureVideoToolCarouselTimer();
+}
+
+function renderStack() {
+  content.innerHTML = `<section class="stack-carousel content-enter" aria-label="Carrousel des technologies">
+    <div class="stack-carousel-stage" role="group" aria-label="Technologies">
+      <button class="stack-carousel-arrow prev" type="button" data-stack-step="-1" aria-label="Technologie précédente">
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+      </button>
+      ${stackItems.map(([name, icon], index) => `
+    <button class="stack-card" type="button" data-stack-index="${index}" aria-label="Afficher ${escapeHtml(name)}">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${icon}/${icon}-original.svg" alt="" loading="lazy">
+      <strong>${escapeHtml(name)}</strong>
+    </button>`).join("")}
+      <button class="stack-carousel-arrow next" type="button" data-stack-step="1" aria-label="Technologie suivante">
+        <i data-lucide="chevron-right" aria-hidden="true"></i>
+      </button>
     </div>
-    <button class="carousel-arrow prev" data-slide="-1" aria-label="Projet précédent"><i data-lucide="chevron-left"></i></button>
-    <button class="carousel-arrow next" data-slide="1" aria-label="Projet suivant"><i data-lucide="chevron-right"></i></button>
-    <div class="carousel-dots" aria-label="Choisir un projet">${devProjects.map((item, index) => `
-      <button class="carousel-dot ${index === currentSlide ? "is-active" : ""}" data-project-index="${index}" aria-label="Afficher ${escapeHtml(item.title)}" aria-current="${index === currentSlide}">
-        <img src="${item.image}" alt="" loading="lazy">
-      </button>`).join("")}</div>
-  </div>`;
-  document.querySelector("#carousel-stage").addEventListener("click", () => openProject(currentSlide));
-  document.querySelector("#carousel-stage").addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openProject(currentSlide); }
+    <div class="stack-carousel-footer">
+      <span class="stack-carousel-count" id="stack-carousel-count" aria-live="polite"></span>
+      <div class="stack-carousel-dots" role="group" aria-label="Choisir une technologie">
+        ${stackItems.map(([name], index) => `
+          <button class="stack-carousel-dot" type="button" data-stack-index="${index}" aria-label="Afficher ${escapeHtml(name)}"></button>
+        `).join("")}
+      </div>
+      <p class="stack-carousel-hint" aria-hidden="true">Glissez pour parcourir les technologies</p>
+    </div>
+  </section>`;
+
+  const carousel = content.querySelector(".stack-carousel");
+  const stage = carousel.querySelector(".stack-carousel-stage");
+  let pointerStartX = null;
+  let didSwipe = false;
+
+  updateStackCarousel(activeStackIndex);
+  carousel.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      updateStackCarousel(activeStackIndex + (event.key === "ArrowRight" ? 1 : -1));
+    }
+  });
+  stage.addEventListener("pointerdown", (event) => {
+    didSwipe = false;
+    pointerStartX = event.clientX;
+    if (event.pointerType === "touch") {
+      stage.setPointerCapture(event.pointerId);
+    }
+  });
+  stage.addEventListener("pointerup", (event) => {
+    if (pointerStartX === null) return;
+    const distance = event.clientX - pointerStartX;
+    pointerStartX = null;
+    if (Math.abs(distance) > 45) {
+      didSwipe = true;
+      updateStackCarousel(activeStackIndex + (distance < 0 ? 1 : -1));
+    }
+  });
+  stage.addEventListener("pointercancel", () => {
+    pointerStartX = null;
+  });
+  stage.addEventListener("click", (event) => {
+    if (didSwipe) {
+      event.preventDefault();
+      event.stopPropagation();
+      didSwipe = false;
+    }
+  });
+
+  configureStackCarouselTimer();
+}
+
+function updateStackCarousel(index) {
+  const carousel = document.querySelector(".stack-carousel");
+  if (!carousel) return;
+
+  const cards = [...carousel.querySelectorAll(".stack-card")];
+  if (!cards.length) return;
+
+  activeStackIndex = (index + cards.length) % cards.length;
+  const stageWidth = carousel.querySelector(".stack-carousel-stage").clientWidth;
+  const step = Math.min(230, Math.max(78, stageWidth * .28));
+
+  cards.forEach((card, cardIndex) => {
+    let offset = cardIndex - activeStackIndex;
+    if (offset > cards.length / 2) offset -= cards.length;
+    if (offset < -cards.length / 2) offset += cards.length;
+
+    const distance = Math.abs(offset);
+    card.style.setProperty("--stack-x", `${offset * step}px`);
+    card.style.setProperty("--stack-z", `${-distance * 70}px`);
+    card.style.setProperty("--stack-rotation", `${-offset * 24}deg`);
+    card.style.setProperty("--stack-scale", String(Math.max(.58, 1.28 - distance * .22)));
+    card.style.setProperty("--stack-opacity", String(distance > 2 ? 0 : 1 - distance * .17));
+    card.style.setProperty("--stack-brightness", String(Math.max(.48, 1 - distance * .2)));
+    card.style.zIndex = String(10 - distance);
+    card.setAttribute("aria-hidden", String(distance > 2));
+    card.tabIndex = distance > 2 ? -1 : 0;
+    card.classList.toggle("is-active", distance === 0);
+
+    if (distance === 0) {
+      card.setAttribute("aria-current", "true");
+    } else {
+      card.removeAttribute("aria-current");
+    }
+  });
+
+  carousel.querySelector("#stack-carousel-count").textContent =
+    `${String(activeStackIndex + 1).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}`;
+  carousel.querySelectorAll(".stack-carousel-dot").forEach((dot, dotIndex) => {
+    const isActive = dotIndex === activeStackIndex;
+    dot.classList.toggle("is-active", isActive);
+    if (isActive) {
+      dot.setAttribute("aria-current", "true");
+    } else {
+      dot.removeAttribute("aria-current");
+    }
   });
 }
 
-function renderGallery(section) {
-  const projects = mediaProjects[section];
-  content.innerHTML = `<div class="gallery-grid content-enter">${projects.map((project) => `
-    <article class="gallery-card reveal">
-      <div class="gallery-media"><img src="${project.image}" alt="${escapeHtml(project.title)}" loading="lazy">
-        <span class="gallery-category">${project.category}</span>
-        <span class="gallery-symbol" aria-hidden="true"><i data-lucide="${section === "video" ? "play" : "image"}"></i></span>
-      </div>
-      <div class="gallery-info"><h3>${project.title}</h3><p>${project.description}</p><div class="gallery-rule"></div></div>
-    </article>`).join("")}</div>`;
+function updateVideoToolCarousel(index) {
+  const carousel = document.querySelector(".video-tools-carousel");
+  if (!carousel) return;
+
+  const cards = [...carousel.querySelectorAll(".video-tool-card")];
+  if (!cards.length) return;
+
+  activeVideoToolIndex = (index + cards.length) % cards.length;
+  const stageWidth = carousel.querySelector(".video-tools-stage").clientWidth;
+  const isMobile = window.matchMedia("(max-width: 700px)").matches;
+  const isDesktop = window.matchMedia("(min-width: 900px)").matches;
+  const isLightTheme = document.documentElement.dataset.theme === "light";
+  const step = Math.min(320, Math.max(95, stageWidth * .4));
+
+  cards.forEach((card, cardIndex) => {
+    let offset = cardIndex - activeVideoToolIndex;
+    if (offset > cards.length / 2) offset -= cards.length;
+    if (offset < -cards.length / 2) offset += cards.length;
+
+    const distance = Math.abs(offset);
+    card.style.setProperty("--tool-x", `${offset * step}px`);
+    card.style.setProperty("--tool-z", `${-distance * 90}px`);
+    card.style.setProperty("--tool-rotation", `${-offset * 18}deg`);
+    card.style.setProperty("--tool-scale", String(Math.max(.5, .96 - distance * .18)));
+    card.style.setProperty("--tool-opacity", String(distance > 2 ? 0 : isLightTheme ? 1 : 1 - distance * .18));
+    card.style.setProperty("--tool-brightness", String(isLightTheme ? 1 : Math.max(.8, 1 - distance * .1)));
+    card.style.setProperty("--tool-blur", `${isLightTheme || isMobile ? 0 : Math.min(distance * .6, 1.2)}px`);
+    card.style.setProperty("--tool-image-blur", `${isLightTheme && isDesktop ? Math.min(distance * 1.2, 2.4) : 0}px`);
+    card.style.setProperty("--tool-carousel-image-scale", String(Math.max(.58, 1 - distance * .2)));
+    card.style.zIndex = String(10 - distance);
+    const isHidden = isMobile ? distance > 0 : distance > 2;
+    card.setAttribute("aria-hidden", String(isHidden));
+    card.tabIndex = isHidden ? -1 : 0;
+    card.classList.toggle("is-active", distance === 0);
+  });
+
+  carousel.querySelector("#video-tools-count").textContent =
+    `${String(activeVideoToolIndex + 1).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}`;
+  carousel.querySelectorAll(".video-tools-dot").forEach((dot, dotIndex) => {
+    const isActive = dotIndex === activeVideoToolIndex;
+    dot.classList.toggle("is-active", isActive);
+    if (isActive) dot.setAttribute("aria-current", "true");
+    else dot.removeAttribute("aria-current");
+  });
+}
+
+function configureVideoToolCarouselTimer() {
+  const carousel = document.querySelector(".video-tools-carousel");
+  const shouldAutoAdvance = carousel
+    && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    && !window.matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+
+  if (!shouldAutoAdvance && videoToolCarouselTimer !== null) {
+    window.clearInterval(videoToolCarouselTimer);
+    videoToolCarouselTimer = null;
+  } else if (shouldAutoAdvance && videoToolCarouselTimer === null) {
+    videoToolCarouselTimer = window.setInterval(() => {
+      if (!document.hidden && !carousel.matches(":hover") && !carousel.contains(document.activeElement)) {
+        updateVideoToolCarousel(activeVideoToolIndex + 1);
+      }
+    }, 5000);
+  }
+}
+
+function configureStackCarouselTimer() {
+  const carousel = document.querySelector(".stack-carousel");
+  const shouldAutoAdvance = carousel
+    && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    && !window.matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+
+  if (!shouldAutoAdvance && stackCarouselTimer !== null) {
+    window.clearInterval(stackCarouselTimer);
+    stackCarouselTimer = null;
+  } else if (shouldAutoAdvance && stackCarouselTimer === null) {
+    stackCarouselTimer = window.setInterval(() => {
+      if (!document.hidden && !carousel.matches(":hover") && !carousel.contains(document.activeElement)) {
+        updateStackCarousel(activeStackIndex + 1);
+      }
+    }, 4500);
+  }
+}
+
+window.addEventListener("resize", () => {
+  if (document.querySelector(".stack-carousel")) {
+    updateStackCarousel(activeStackIndex);
+    configureStackCarouselTimer();
+  }
+  if (document.querySelector(".video-tools-carousel")) {
+    updateVideoToolCarousel(activeVideoToolIndex);
+    configureVideoToolCarouselTimer();
+  }
+  if (document.querySelector(".project-carousel")) {
+    updateProjectCarousel(currentSlide);
+  }
+});
+
+function renderCarousel(projects = devProjects, section = "dev") {
+  const sectionName = section === "video" ? "vidéo" : section === "photo" ? "photographie" : "développement";
+  content.innerHTML = `<section class="project-carousel${section === "photo" ? " project-carousel-photo" : ""} content-enter" aria-label="Carrousel des projets ${sectionName}">
+    <div class="project-carousel-stage" role="group" tabindex="0" aria-label="Glissez pour parcourir les projets">
+      ${projects.map((project, index) => `
+        <article class="project-slide" data-project-slide-index="${index}" role="button" tabindex="-1"
+          aria-label="Voir le projet ${escapeHtml(project.title)}" aria-hidden="true">
+          <div class="project-slide-media">
+            ${section === "video" && project.video
+              ? `<video class="project-slide-preview" data-short-video src="${escapeHtml(project.video)}" poster="${escapeHtml(project.image)}" muted playsinline loop preload="none"></video>`
+              : `<img src="${escapeHtml(project.image)}" alt="" loading="lazy">`}
+            <div class="project-slide-shade"></div>
+            <div class="project-slide-copy">
+              <span class="project-slide-tech">${escapeHtml(section === "dev" ? project.tech : project.category)}</span>
+              <h3>${escapeHtml(project.title)}</h3>
+              <p>${escapeHtml(project.description)}</p>
+            </div>
+          </div>
+        </article>`).join("")}
+    </div>
+    <p class="project-carousel-count" aria-live="polite"></p>
+    <p class="project-carousel-hint">Glissez pour parcourir les projets</p>
+  </section>`;
+
+  const stage = content.querySelector(".project-carousel-stage");
+  stage.querySelectorAll("[data-short-video]").forEach(limitShortVideo);
+  let pointerStartX = null;
+  let pointerStartSlideIndex = null;
+  let didSwipe = false;
+
+  updateProjectCarousel(currentSlide);
+
+  stage.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    pointerStartX = event.clientX;
+    const slide = event.target.closest(".project-slide");
+    pointerStartSlideIndex = slide ? Number(slide.dataset.projectSlideIndex) : null;
+    didSwipe = false;
+    stage.setPointerCapture(event.pointerId);
+  });
+  stage.addEventListener("pointerup", (event) => {
+    if (pointerStartX === null) return;
+    const distance = event.clientX - pointerStartX;
+    pointerStartX = null;
+    if (Math.abs(distance) > 45) {
+      didSwipe = true;
+      pointerStartSlideIndex = null;
+      updateProjectCarousel(currentSlide + (distance < 0 ? 1 : -1));
+    }
+  });
+  stage.addEventListener("pointercancel", () => {
+    pointerStartX = null;
+    pointerStartSlideIndex = null;
+  });
+  stage.addEventListener("click", (event) => {
+    if (didSwipe) {
+      event.preventDefault();
+      didSwipe = false;
+      return;
+    }
+    const slide = event.target.closest(".project-slide");
+    const projectIndex = slide
+      ? Number(slide.dataset.projectSlideIndex)
+      : pointerStartSlideIndex;
+    pointerStartSlideIndex = null;
+    if (projectIndex === null) return;
+    if (projectIndex === currentSlide) {
+      if (section === "video" || section === "photo") {
+        openMediaProject(projects[projectIndex]);
+      } else {
+        openProject(currentSlide);
+      }
+    } else {
+      updateProjectCarousel(projectIndex);
+    }
+  });
+  stage.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      updateProjectCarousel(currentSlide + (event.key === "ArrowRight" ? 1 : -1));
+      stage.querySelector(`[data-project-slide-index="${currentSlide}"]`)?.focus({ preventScroll: true });
+    } else if (event.key === "Enter" || event.key === " ") {
+      const slide = event.target.closest(".project-slide");
+      if (slide) {
+        event.preventDefault();
+        const projectIndex = Number(slide.dataset.projectSlideIndex);
+        if (section === "video" || section === "photo") {
+          openMediaProject(projects[projectIndex]);
+        } else {
+          openProject(projectIndex);
+        }
+      }
+    }
+  });
+}
+
+function updateProjectCarousel(index) {
+  const carousel = document.querySelector(".project-carousel");
+  if (!carousel) return;
+
+  const slides = [...carousel.querySelectorAll(".project-slide")];
+  if (!slides.length) return;
+
+  currentSlide = (index + slides.length) % slides.length;
+  const stageWidth = carousel.querySelector(".project-carousel-stage").clientWidth;
+  const step = Math.min(220, Math.max(100, stageWidth * .24));
+
+  slides.forEach((slide, slideIndex) => {
+    let offset = slideIndex - currentSlide;
+    if (offset > slides.length / 2) offset -= slides.length;
+    if (offset < -slides.length / 2) offset += slides.length;
+
+    const distance = Math.abs(offset);
+    slide.style.setProperty("--project-x", `${offset * step}px`);
+    slide.style.setProperty("--project-z", `${-distance * 90}px`);
+    slide.style.setProperty("--project-rotation", `${-offset * 12}deg`);
+    slide.style.setProperty("--project-scale", String(Math.max(.58, 1.12 - distance * .18)));
+    slide.style.setProperty("--project-opacity", String(distance > 2 ? 0 : 1 - distance * .18));
+    slide.style.zIndex = String(10 - distance);
+    slide.setAttribute("aria-hidden", String(distance > 2));
+    slide.tabIndex = distance === 0 ? 0 : -1;
+    slide.classList.toggle("is-active", distance === 0);
+    const preview = slide.querySelector("[data-short-video]");
+    if (preview) {
+      if (distance === 0 && !modal.classList.contains("is-open")) {
+        if (preview.paused) {
+          if (preview.currentTime >= 10 || preview.ended) preview.currentTime = 0;
+          preview.play().catch(() => {
+            preview.controls = true;
+          });
+        }
+      } else {
+        preview.pause();
+        preview.currentTime = 0;
+      }
+    }
+    if (distance === 0) {
+      slide.setAttribute("aria-current", "true");
+    } else {
+      slide.removeAttribute("aria-current");
+    }
+  });
+
+  carousel.querySelector(".project-carousel-count").textContent =
+    `${String(currentSlide + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
+}
+
+function openMediaProject(project) {
+  document.querySelectorAll(".project-slide-preview").forEach((preview) => preview.pause());
+  const media = project.video
+    ? `<video class="modal-video" data-short-video src="${escapeHtml(project.video)}" poster="${escapeHtml(project.image)}" controls autoplay muted playsinline loop preload="metadata"></video>`
+    : `<img class="modal-image" src="${escapeHtml(project.image)}" alt="${escapeHtml(project.title)}">`;
+  modalContent.innerHTML = `${media}
+    <span class="project-slide-tech">${escapeHtml(project.category)}</span>
+    <h2 id="modal-title">${escapeHtml(project.title)}</h2>
+    <p>${escapeHtml(project.description)}</p>`;
+  modalContent.querySelectorAll("[data-short-video]").forEach(limitShortVideo);
+  modal.classList.add("is-open");
+  modal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("no-scroll");
+  window.lucide?.createIcons();
+  document.querySelector("#modal-close").focus();
+}
+
+function limitShortVideo(video) {
+  video.addEventListener("timeupdate", () => {
+    if (video.currentTime >= 10) video.currentTime = 0;
+  });
 }
 
 function observeReveals() {
@@ -147,8 +758,32 @@ function observeReveals() {
 }
 
 function render() {
-  const isDevelopment = activeSection === "dev";
-  devTabs.hidden = !isDevelopment;
+  if (stackCarouselTimer !== null) {
+    window.clearInterval(stackCarouselTimer);
+    stackCarouselTimer = null;
+  }
+  if (videoToolCarouselTimer !== null) {
+    window.clearInterval(videoToolCarouselTimer);
+    videoToolCarouselTimer = null;
+  }
+
+  const hasTabbedContent = activeSection === "dev" || activeSection === "video" || activeSection === "photo";
+  devTabs.hidden = !hasTabbedContent;
+  devTabs.setAttribute("aria-label", activeSection === "video"
+    ? "Contenu vidéo"
+    : activeSection === "photo" ? "Contenu photographie" : "Contenu développement");
+  const tabLabels = activeSection === "video"
+    ? { services: "Services", tools: "Outils", projects: "Mes projets" }
+    : activeSection === "photo"
+      ? { services: "Services", tools: "Matériel", projects: "Réalisations" }
+      : { services: "Services", tools: "Mes Stack", projects: "Mes Projets" };
+  document.querySelectorAll(".view-tab").forEach((button) => {
+    button.textContent = tabLabels[button.dataset.view];
+    const active = button.dataset.view === activeView;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-selected", String(active));
+  });
+
   document.querySelectorAll("[data-section-switch]").forEach((button) => {
     const active = button.dataset.sectionSwitch === activeSection;
     button.classList.toggle("is-active", active);
@@ -158,30 +793,24 @@ function render() {
   if (activeSection === "video") {
     sectionTitle.textContent = "Production Vidéo";
     sectionKicker.textContent = "02 / MOVING IMAGE";
-    renderGallery("video");
+    if (activeView === "services") renderVideoServices();
+    if (activeView === "tools") renderVideoTools();
+    if (activeView === "projects") renderCarousel(mediaProjects.video, "video");
   } else if (activeSection === "photo") {
     sectionTitle.textContent = "Photographie";
     sectionKicker.textContent = "03 / STILL IMAGE";
-    renderGallery("photo");
+    if (activeView === "services") renderServices(photoServiceItems);
+    if (activeView === "tools") renderVideoTools(photoToolItems, "Matériel photo");
+    if (activeView === "projects") renderCarousel(mediaProjects.photo, "photo");
   } else {
     sectionTitle.textContent = "Développement";
     sectionKicker.textContent = "01 / DIGITAL CRAFT";
     if (activeView === "services") renderServices();
-    if (activeView === "stack") renderStack();
+    if (activeView === "tools") renderStack();
     if (activeView === "projects") renderCarousel();
-    document.querySelectorAll(".view-tab").forEach((button) => {
-      const active = button.dataset.view === activeView;
-      button.classList.toggle("is-active", active);
-      button.setAttribute("aria-selected", String(active));
-    });
   }
   observeReveals();
   window.lucide?.createIcons();
-}
-
-function changeSlide(offset) {
-  currentSlide = (currentSlide + offset + devProjects.length) % devProjects.length;
-  renderCarousel();
 }
 
 function openProject(index) {
@@ -199,15 +828,21 @@ function openProject(index) {
 }
 
 function closeProject() {
+  modalContent.querySelectorAll("video").forEach((video) => video.pause());
   modal.classList.remove("is-open");
   modal.setAttribute("aria-hidden", "true");
   document.body.classList.remove("no-scroll");
+  if (document.querySelector(".project-carousel")) updateProjectCarousel(currentSlide);
 }
 
 document.addEventListener("click", (event) => {
   const sectionButton = event.target.closest("[data-section-switch]");
   if (sectionButton) {
-    activeSection = sectionButton.dataset.sectionSwitch;
+    const nextSection = sectionButton.dataset.sectionSwitch;
+    if (nextSection !== activeSection && (nextSection === "dev" || nextSection === "video")) {
+      activeView = "services";
+    }
+    activeSection = nextSection;
     const mobileLinks = document.querySelector("#mobile-links");
     mobileLinks.hidden = true;
     document.querySelector("#menu-toggle").setAttribute("aria-expanded", "false");
@@ -220,13 +855,24 @@ document.addEventListener("click", (event) => {
     render();
   }
 
-  const slideButton = event.target.closest("[data-slide]");
-  if (slideButton) changeSlide(Number(slideButton.dataset.slide));
+  const stackStepButton = event.target.closest("[data-stack-step]");
+  if (stackStepButton) {
+    updateStackCarousel(activeStackIndex + Number(stackStepButton.dataset.stackStep));
+  }
 
-  const projectButton = event.target.closest("[data-project-index]");
-  if (projectButton) {
-    currentSlide = Number(projectButton.dataset.projectIndex);
-    renderCarousel();
+  const stackIndexButton = event.target.closest("[data-stack-index]");
+  if (stackIndexButton) {
+    updateStackCarousel(Number(stackIndexButton.dataset.stackIndex));
+  }
+
+  const videoToolStepButton = event.target.closest("[data-video-tool-step]");
+  if (videoToolStepButton) {
+    updateVideoToolCarousel(activeVideoToolIndex + Number(videoToolStepButton.dataset.videoToolStep));
+  }
+
+  const videoToolIndexButton = event.target.closest("[data-video-tool-index]");
+  if (videoToolIndexButton) {
+    updateVideoToolCarousel(Number(videoToolIndexButton.dataset.videoToolIndex));
   }
 
   if (event.target.closest("[data-close-modal]")) closeProject();
@@ -257,7 +903,7 @@ function applyTheme(theme) {
 
   const metaTheme = document.querySelector("#meta-theme-color");
   if (metaTheme) {
-    metaTheme.setAttribute("content", isLight ? "#f3f2ed" : "#000000");
+    metaTheme.setAttribute("content", isLight ? "#e8eaec" : "#000000");
   }
 
   const label = isLight ? "Passer au mode sombre" : "Passer au mode clair";
@@ -271,6 +917,7 @@ function applyTheme(theme) {
     mobileLabel.textContent = isLight ? "Mode sombre" : "Mode clair";
   }
 
+  updateVideoToolCarousel(activeVideoToolIndex);
   window.lucide?.createIcons();
 }
 
@@ -285,6 +932,48 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && modal?.classList.contains("is-open")) closeProject();
 });
 
+const certificateDialog = document.querySelector("#certificate-dialog");
+const certificateDialogImage = document.querySelector("#certificate-dialog-image");
+const certificateDialogLabel = document.querySelector("#certificate-dialog-label");
+const certificateDialogTitle = document.querySelector("#certificate-dialog-title");
+const certificateDialogDetails = document.querySelector("#certificate-dialog-details");
+
+document.querySelectorAll("[data-certificate-open]").forEach((trigger) => {
+  trigger.addEventListener("click", () => {
+    const card = trigger.closest(".about-certificate-card");
+    const image = card.querySelector(".about-certificate-media img");
+    const label = card.querySelector(".about-certificate-label");
+    const title = card.querySelector(".about-certificate-title");
+    const details = card.querySelector(".about-certificate-details");
+
+    certificateDialogImage.src = image.src;
+    certificateDialogImage.alt = image.alt;
+    certificateDialogLabel.textContent = label.textContent;
+    certificateDialogTitle.textContent = title.textContent;
+    certificateDialogDetails.replaceChildren(...Array.from(details.children, (element) => element.cloneNode(true)));
+    certificateDialog.showModal();
+    document.querySelector("#certificate-dialog-close").focus();
+    window.lucide?.createIcons();
+  });
+});
+
+document.querySelector("#certificate-dialog-close")?.addEventListener("click", () => {
+  certificateDialog.close();
+});
+
+certificateDialog?.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  certificateDialog.close();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && certificateDialog?.open) certificateDialog.close();
+});
+
+certificateDialog?.addEventListener("click", (event) => {
+  if (event.target === certificateDialog) certificateDialog.close();
+});
+
 document.querySelector("#menu-toggle")?.addEventListener("click", (event) => {
   const button = event.currentTarget;
   const isOpen = button.getAttribute("aria-expanded") === "true";
@@ -296,11 +985,21 @@ document.querySelector("#menu-toggle")?.addEventListener("click", (event) => {
 
 const nav = document.querySelector("#floating-nav");
 const hero = document.querySelector("#hero");
+const aboutPage = document.querySelector(".about-page-shell");
 const coverSplash = document.querySelector("#cover-splash");
+
+if (nav && !coverSplash) {
+  nav.classList.add("nav-always-visible");
+}
 
 window.addEventListener("scroll", () => {
   const scrollY = window.scrollY;
   const coverH = coverSplash ? coverSplash.offsetHeight : 0;
+
+  if (aboutPage) {
+    const progress = Math.min(scrollY / (window.innerHeight * 0.8), 1);
+    document.documentElement.style.setProperty("--about-background-blur", `${(progress * 8).toFixed(1)}px`);
+  }
 
   // Nav appears after user scrolls past the cover splash
   if (nav && !nav.classList.contains("nav-always-visible")) {
@@ -309,10 +1008,13 @@ window.addEventListener("scroll", () => {
 
   // Parallax fade on hero-content (relative to position within hero)
   if (hero) {
+    const heroScroll = Math.max(0, scrollY - coverH);
+    const progress = Math.min(heroScroll / (window.innerHeight * 0.72), 1);
+    document.documentElement.style.setProperty("--scroll-glass-blur", `${(progress * 12).toFixed(1)}px`);
+    document.documentElement.style.setProperty("--hero-content-blur", `${(progress * 5).toFixed(1)}px`);
+
     const heroContent = hero.querySelector(".hero-content");
     if (heroContent) {
-      const heroScroll = Math.max(0, scrollY - coverH);
-      const progress = Math.min(heroScroll / (window.innerHeight * 0.72), 1);
       heroContent.style.opacity = String(1 - progress * 0.8);
       heroContent.style.transform = `scale(${1 - progress * 0.045})`;
     }
