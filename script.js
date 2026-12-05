@@ -242,9 +242,30 @@ const devProjects = [
 
 const mediaProjects = {
   video: [
-    { title: "Commercial Production", category: "Publicité", description: "Direction créative et production", image: "https://images.unsplash.com/photo-1775559065510-7ad57282b73e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
-    { title: "Documentary", category: "Documentaire", description: "Réalisation et montage", image: "https://images.unsplash.com/photo-1758390851386-79c99432120e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
-    { title: "Music Video", category: "Clip Musical", description: "Direction artistique et post-production", image: "https://images.unsplash.com/photo-1768483546760-06fdb0efaf81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=900" },
+    {
+      title: "Portrait en pleine nature",
+      category: "Portrait",
+      description: "Portrait filmé en extérieur, au cœur d'un décor verdoyant.",
+      video: "assets/video-projects/project-video-2026-12-04-100134.mp4",
+    },
+    {
+      title: "Portrait en forêt",
+      category: "Portrait",
+      description: "Séance vidéo de portrait dans un cadre forestier.",
+      video: "assets/video-projects/project-video-2026-12-04-100206.mp4",
+    },
+    {
+      title: "Présentation en extérieur",
+      category: "Présentation",
+      description: "Prise de parole filmée en plein air.",
+      video: "assets/video-projects/project-video-2026-12-04-100327.mp4",
+    },
+    {
+      title: "Vue aérienne par drone",
+      category: "Prise de vue aérienne",
+      description: "Survol urbain capturé au coucher du soleil.",
+      video: "assets/video-projects/project-video-2026-12-01-170753.mp4",
+    },
   ],
   photo: [
     { title: "Portrait d'anniversaire", category: "Portrait", description: "Portrait en extérieur réalisé à l'occasion d'un anniversaire.", image: "assets/photo-projects/portrait-anniversaire.jpg" },
@@ -580,12 +601,12 @@ function renderCarousel(projects = devProjects, section = "dev") {
   content.innerHTML = `<section class="project-carousel${section === "photo" ? " project-carousel-photo" : ""} content-enter" aria-label="Carrousel des projets ${sectionName}">
     <div class="project-carousel-stage" role="group" tabindex="0" aria-label="Glissez pour parcourir les projets">
       ${projects.map((project, index) => `
-        <article class="project-slide" data-project-slide-index="${index}" role="button" tabindex="-1"
+        <article class="project-slide${project.video ? " project-slide-video" : ""}" data-project-slide-index="${index}" role="button" tabindex="-1"
           aria-label="Voir le projet ${escapeHtml(project.title)}" aria-hidden="true">
           <div class="project-slide-media">
             ${section === "video" && project.video
-              ? `<video class="project-slide-preview" data-short-video src="${escapeHtml(project.video)}" poster="${escapeHtml(project.image)}" muted playsinline loop preload="none"></video>`
-              : `<img src="${escapeHtml(project.image)}" alt="" loading="lazy">`}
+              ? `<video class="project-slide-preview" src="${escapeHtml(project.video)}" ${project.image ? `poster="${escapeHtml(project.image)}"` : ""} controls muted playsinline loop preload="metadata"></video>`
+              : `${section === "photo" ? `<img class="project-slide-backdrop" src="${escapeHtml(project.image)}" alt="" loading="lazy" aria-hidden="true">` : ""}<img src="${escapeHtml(project.image)}" alt="" loading="lazy">`}
             <div class="project-slide-shade"></div>
             <div class="project-slide-copy">
               <span class="project-slide-tech">${escapeHtml(section === "dev" ? project.tech : project.category)}</span>
@@ -595,12 +616,21 @@ function renderCarousel(projects = devProjects, section = "dev") {
           </div>
         </article>`).join("")}
     </div>
+    ${section === "video" ? `<div class="project-carousel-controls" role="group" aria-label="Navigation des vidéos">
+      <button class="project-carousel-control" type="button" data-project-step="-1" aria-label="Vidéo précédente">
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+        <span>Précédente</span>
+      </button>
+      <button class="project-carousel-control" type="button" data-project-step="1" aria-label="Vidéo suivante">
+        <span>Suivante</span>
+        <i data-lucide="chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>` : ""}
     <p class="project-carousel-count" aria-live="polite"></p>
     <p class="project-carousel-hint">Glissez pour parcourir les projets</p>
   </section>`;
 
   const stage = content.querySelector(".project-carousel-stage");
-  stage.querySelectorAll("[data-short-video]").forEach(limitShortVideo);
   let pointerStartX = null;
   let pointerStartSlideIndex = null;
   let didSwipe = false;
@@ -609,6 +639,11 @@ function renderCarousel(projects = devProjects, section = "dev") {
 
   stage.addEventListener("pointerdown", (event) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
+    if (event.target.closest(".project-slide-preview")) {
+      pointerStartX = null;
+      pointerStartSlideIndex = null;
+      return;
+    }
     pointerStartX = event.clientX;
     const slide = event.target.closest(".project-slide");
     pointerStartSlideIndex = slide ? Number(slide.dataset.projectSlideIndex) : null;
@@ -630,6 +665,7 @@ function renderCarousel(projects = devProjects, section = "dev") {
     pointerStartSlideIndex = null;
   });
   stage.addEventListener("click", (event) => {
+    if (event.target.closest(".project-slide-preview")) return;
     if (didSwipe) {
       event.preventDefault();
       didSwipe = false;
@@ -652,6 +688,7 @@ function renderCarousel(projects = devProjects, section = "dev") {
     }
   });
   stage.addEventListener("keydown", (event) => {
+    if (event.target.closest(".project-slide-preview")) return;
     if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       event.preventDefault();
       updateProjectCarousel(currentSlide + (event.key === "ArrowRight" ? 1 : -1));
@@ -681,6 +718,7 @@ function updateProjectCarousel(index) {
   currentSlide = (index + slides.length) % slides.length;
   const stageWidth = carousel.querySelector(".project-carousel-stage").clientWidth;
   const step = Math.min(220, Math.max(100, stageWidth * .24));
+  const isMobile = window.matchMedia("(max-width: 700px)").matches;
 
   slides.forEach((slide, slideIndex) => {
     let offset = slideIndex - currentSlide;
@@ -688,20 +726,22 @@ function updateProjectCarousel(index) {
     if (offset < -slides.length / 2) offset += slides.length;
 
     const distance = Math.abs(offset);
-    slide.style.setProperty("--project-x", `${offset * step}px`);
-    slide.style.setProperty("--project-z", `${-distance * 90}px`);
-    slide.style.setProperty("--project-rotation", `${-offset * 12}deg`);
-    slide.style.setProperty("--project-scale", String(Math.max(.58, 1.12 - distance * .18)));
-    slide.style.setProperty("--project-opacity", String(distance > 2 ? 0 : 1 - distance * .18));
+    const isActive = distance === 0;
+    const isVisible = isMobile ? isActive : distance <= 2;
+    slide.style.setProperty("--project-x", `${isMobile ? 0 : offset * step}px`);
+    slide.style.setProperty("--project-z", `${isMobile ? 0 : -distance * 90}px`);
+    slide.style.setProperty("--project-rotation", `${isMobile ? 0 : -offset * 12}deg`);
+    slide.style.setProperty("--project-scale", String(isMobile ? 1 : Math.max(.58, 1.12 - distance * .18)));
+    slide.style.setProperty("--project-opacity", String(isVisible ? 1 - distance * .18 : 0));
     slide.style.zIndex = String(10 - distance);
-    slide.setAttribute("aria-hidden", String(distance > 2));
-    slide.tabIndex = distance === 0 ? 0 : -1;
-    slide.classList.toggle("is-active", distance === 0);
-    const preview = slide.querySelector("[data-short-video]");
+    slide.setAttribute("aria-hidden", String(!isVisible));
+    slide.tabIndex = isActive ? 0 : -1;
+    slide.classList.toggle("is-active", isActive);
+    const preview = slide.querySelector(".project-slide-preview");
     if (preview) {
-      if (distance === 0 && !modal.classList.contains("is-open")) {
+      if (isActive && !modal.classList.contains("is-open")) {
         if (preview.paused) {
-          if (preview.currentTime >= 10 || preview.ended) preview.currentTime = 0;
+          if (preview.ended) preview.currentTime = 0;
           preview.play().catch(() => {
             preview.controls = true;
           });
@@ -711,7 +751,7 @@ function updateProjectCarousel(index) {
         preview.currentTime = 0;
       }
     }
-    if (distance === 0) {
+    if (isActive) {
       slide.setAttribute("aria-current", "true");
     } else {
       slide.removeAttribute("aria-current");
@@ -725,24 +765,17 @@ function updateProjectCarousel(index) {
 function openMediaProject(project) {
   document.querySelectorAll(".project-slide-preview").forEach((preview) => preview.pause());
   const media = project.video
-    ? `<video class="modal-video" data-short-video src="${escapeHtml(project.video)}" poster="${escapeHtml(project.image)}" controls autoplay muted playsinline loop preload="metadata"></video>`
+    ? `<video class="modal-video" src="${escapeHtml(project.video)}" ${project.image ? `poster="${escapeHtml(project.image)}"` : ""} controls autoplay muted playsinline loop preload="metadata"></video>`
     : `<img class="modal-image" src="${escapeHtml(project.image)}" alt="${escapeHtml(project.title)}">`;
   modalContent.innerHTML = `${media}
     <span class="project-slide-tech">${escapeHtml(project.category)}</span>
     <h2 id="modal-title">${escapeHtml(project.title)}</h2>
     <p>${escapeHtml(project.description)}</p>`;
-  modalContent.querySelectorAll("[data-short-video]").forEach(limitShortVideo);
   modal.classList.add("is-open");
   modal.setAttribute("aria-hidden", "false");
   document.body.classList.add("no-scroll");
   window.lucide?.createIcons();
   document.querySelector("#modal-close").focus();
-}
-
-function limitShortVideo(video) {
-  video.addEventListener("timeupdate", () => {
-    if (video.currentTime >= 10) video.currentTime = 0;
-  });
 }
 
 function observeReveals() {
@@ -853,6 +886,11 @@ document.addEventListener("click", (event) => {
   if (viewButton) {
     activeView = viewButton.dataset.view;
     render();
+  }
+
+  const projectStepButton = event.target.closest("[data-project-step]");
+  if (projectStepButton) {
+    updateProjectCarousel(currentSlide + Number(projectStepButton.dataset.projectStep));
   }
 
   const stackStepButton = event.target.closest("[data-stack-step]");
